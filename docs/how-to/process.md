@@ -10,7 +10,13 @@ tags:
 
 **App:** Scope Archive → Explore → **Prepare for Siril**
 
-Copies the session's lights — and the matching darks from the [Dark Library](#darks) when the 🎯 badge found some — to a processing folder, with a `siril_session.json`. The frames the Dwarf rejected (`failed_`) are left out. Run it in Siril with the **Dwarfium Archive Selector** script (by Stephan Schmidt-Bilkenroth; a copy is in Scope Archive's `extern` folder) to calibrate, register and stack — or to [measure a variable star](photometry.md#measure).
+Copies the session's lights — and the matching darks from the [Dark Library](#darks) when the 🎯 badge found some — to a processing folder, with a `siril_session.json`. The frames the Dwarf rejected (`failed_`) are left out. Run it in Siril with the **Dwarfium Archive Selector** script (by Stefan Schmidt-Bilkenroth; a copy is in Scope Archive's `extern` folder) to calibrate, register and stack — or to [measure a variable star](photometry.md#measure).
+
+The script also:
+
+- makes **one stack per instrument** when a filter holds several (DWARF mini and DWARF 3);
+- combines **HaRGB** from two Dwarfs on one target: alignment chosen from the lights' real size and scale, gradient removal, adjustable blend, optional star separation with StarNet;
+- works **without Scope Archive** for photometry: from a session folder, with flats and darks added by hand.
 
 ## Stack several nights of a target in Siril { #siril-megastack }
 
@@ -36,6 +42,8 @@ A library is a `CALI_FRAME` folder on a backup drive, files named like `dark_exp
 - **Download Darks** — opens Transfer set to copy `CALI_FRAME` from the Dwarf.
 - In Explore, the 🎯 badge says if a session has matching darks: green (temperature in range), orange (closest), red (none).
 - A dark session whose temperature drifted a degree (frames at 19 and 20 °C) gives all its frames, stacked together.
+
+**Missing darks** (button on the Dark Library page): compares a Dwarf's sessions with the darks of its libraries, and lists the darks to take (same exposure, gain and binning, at about the temperature given).
 
 ## Keep my processed images next to the raw session { #manual-sessions }
 

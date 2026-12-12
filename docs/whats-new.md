@@ -7,6 +7,17 @@ The highlights of the latest versions, with the page that explains them. Every d
 
 ## Dwarfium Lite
 
+### 3.2.7 – 3.2.10 — November and December 2026
+
+- **Raw images of the running capture**, shot by shot, to spot trails or clouds while it runs. → [Raw images](how-to/capture.md#raw-images)
+- **Native schedule**: the variable star button and **Keep in my objects**, as in the program editor. → [Native schedule](how-to/capture.md#native)
+- **Watch page**: the live view when no capture is running, the stacked image during one. → [Watch](how-to/remote.md#watch)
+- **Milky Way planner** and **Programs overview** are now pages of the app, in your language, and a link can carry `?lang=`. → [Milky Way](how-to/mosaic.md#milky-way-planner)
+- **Remove this Dwarf**, at the end of its Settings. → [Remove a Dwarf](how-to/connect.md#remove)
+- A session that ended while Lite was stopped is **checked against the Dwarf's final file**: complete, it is filed as done. → [Capture](how-to/capture.md#force-resume)
+- Mosaics: an image in the **full-screen view**, and a finished mosaic no longer filed as failed after a restart. → [Full screen](how-to/capture.md#full-screen)
+- The integration time shown counts **stacked frames only**. → [View / Check](how-to/explore.md#view-check)
+
 ### 3.2.6 — October 2026
 
 - **Full-screen stacking view**: the stacked image, the session's progress and settings over it, display adjustments shared with the watch views, zoom. → [Full screen](how-to/capture.md#full-screen)
@@ -42,8 +53,18 @@ The highlights of the latest versions, with the page that explains them. Every d
 
 ## Dwarfium Scope Archive
 
+### V3.4.7 – V3.4.8 — November and December 2026
+
+- **Timezone per observation location**, and an **altitude chart** for each target of *What to shoot tonight*. → [Tonight](how-to/plan.md#tonight)
+- **Missing darks**: the darks still to take for your sessions. → [Darks](how-to/process.md#darks)
+- **Aladin is built in**, with other servers tried when the main ones don't answer. → [Sky map](how-to/explore.md#sky-map)
+- Siril script: **photometry from a session folder**, the **rejected frames** on request, improved **HaRGB** combination, one stack per instrument. → [Measure](how-to/photometry.md#measure), [Siril](how-to/process.md#siril)
+
 ### V3.4.6 — October 2026
 
+- **Photometry (auto)**: a session measured from Explore, without opening Siril. → [Photometry (auto)](how-to/photometry.md#auto)
+- **O–C diagram** of a star across its nights, and **export for the AAVSO**. → [O–C](how-to/photometry.md#oc), [AAVSO](how-to/photometry.md#aavso)
+- Frames you trashed can be **deleted from the Dwarf** too; the session shows the exposure really on the disk. → [Quality](how-to/explore.md#quality)
 - **Variable star photometry** in the Siril script: Check exposure, light curve, plate solve by `seqplatesolve`, resume after a stop, the flat used, cloudy images left out. → [Measure](how-to/photometry.md#measure)
 - **Time of maximum / minimum** with its error and the **O–C**. → [Extrema](how-to/photometry.md#extrema)
 - Explore: **Photometry** tab, a star's sessions put together across the drives. → [Light curves](how-to/photometry.md#results)
@@ -67,6 +88,7 @@ The highlights of the latest versions, with the page that explains them. Every d
 
 ## Dwarfium Hub
 
+- **0.1.5**: the Hub **updates itself**, and can go back; the apps it started keep running. → [Update the Hub](how-to/maintain.md#update-hub)
 - **Installations** tab: home and Tailscale instances, FTP reachability. → [Remote site](how-to/remote.md#remote-site)
 - **Dwarfs** tab: link, create, identify. → [Link](how-to/connect.md#link)
 - **Synchronize** two Lite installations. → [Laptop](how-to/remote.md#laptop)

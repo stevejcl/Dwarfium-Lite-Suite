@@ -16,6 +16,14 @@ tags:
 - Only program files are replaced: **your data is never touched** (Dwarfs, configs, sessions, database, settings).
 - **Back to x.y.z** restores the files the last update replaced.
 
+## Update the Hub itself { #update-hub }
+
+**App:** Dwarfium Hub → header
+
+When a newer Hub exists, it offers to update: it closes and restarts by itself, keeping your data and settings. The apps it started keep running. You can also go back to the previous version. The check is made when the Hub starts.
+
+Not available when the Hub runs from source.
+
 ## Start the apps automatically and restart them if they crash { #autostart }
 
 **App:** Dwarfium Hub

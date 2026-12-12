@@ -17,11 +17,11 @@ tags:
 | What to shoot tonight | Targets well placed tonight, plan them on a Dwarf, tonight's plan | [Tonight](../how-to/plan.md#tonight) |
 | Dwarf Configuration | Your Dwarfs (USB path, IP, model); analyze a Dwarf's drive; sessions with errors | [Back up](../how-to/archive.md#transfer) |
 | Backup Drive | Your backup drives; analyze, check integrity, transfer history | [Back up](../how-to/archive.md#analyze-all) |
-| Explore | Every session by object, filters, details, gallery, frames, notes, scores, Clean / Restore FITS, Prepare for Siril, SkyBot, Megastack, Photometry tab | [Explore](../how-to/explore.md#explore), [Light curves](../how-to/photometry.md#results) |
+| Explore | Every session by object, filters, details, gallery, frames, notes, scores, Clean / Restore FITS, Prepare for Siril, SkyBot, Megastack, Photometry (auto), Photometry tab (O–C, AAVSO export) | [Explore](../how-to/explore.md#explore), [Light curves](../how-to/photometry.md#results) |
 | Transfer | Archive (Dwarf → backup) or Restore, USB or FTP, in the background | [Back up](../how-to/archive.md#transfer) |
 | Import a session | One session sent from Dwarfium Lite | [Archive one session](../how-to/archive.md#one-session) |
 | Manual Sessions / Manual Explore | Your processed images, linked to their raw session | [Manual sessions](../how-to/process.md#manual-sessions) |
-| Dark Library | Your dark frames and how they match the sessions | [Darks](../how-to/process.md#darks) |
+| Dark Library | Your dark frames, how they match the sessions, the missing ones | [Darks](../how-to/process.md#darks) |
 | Mosaic | Stitch, Merge, Repair, **Milky Way** | [Mosaics](../how-to/mosaic.md#stitch) |
 | Storage Report | Which sessions take the space | [Report](../how-to/archive.md#report) |
 | Sky Map | All your sessions on the sky (Aladin Lite) | [Sky map](../how-to/explore.md#sky-map) |
