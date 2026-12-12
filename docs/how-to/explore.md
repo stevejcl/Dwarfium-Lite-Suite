@@ -35,12 +35,16 @@ Also on a session: **Session Notes** (moon, seeing, location, notes), favourites
 
 - **Image Quality Score** (0–100, ⭐ to ⭐⭐⭐⭐⭐): stack rate, total exposure, darks, then image analysis (dynamic range, contrast, entropy). Filter Explore by score.
 - **Frames:** each frame's JPG in a gallery (previous / next, space to mark). Marked frames go to the session's trash — so a megastack or restack only takes the good ones. **Delete the rejected frames** takes the ones the Dwarf rejected (`failed_`) at once. The trash can be restored or emptied.
+- With the Dwarf plugged in by USB, **Delete them from the Dwarf too** removes the trashed frames still on it, so its own Megastack leaves them out. Permanent on the Dwarf (they stay in the trash); restart the Dwarf before the Megastack.
+- The session's details show the **total exposure on the disk**, next to the frame count.
 
 ## See all my sessions on a sky map { #sky-map }
 
 **App:** Scope Archive → **Sky Map** (Aladin Lite)
 
 Each solved session drawn with its real footprint, mosaic panels one by one, overlaps highlighted. **Best session per object** keeps the best-scored one; **Hide from the Sky Map** on a session.
+
+Aladin Lite is included in Scope Archive. The sky images and SIMBAD still need Internet: several servers are tried when the main ones don't answer.
 
 Sessions are solved with **ASTAP** (local; path and D50 / G05 databases in Settings) or **astrometry.net** (API key in Settings).
 

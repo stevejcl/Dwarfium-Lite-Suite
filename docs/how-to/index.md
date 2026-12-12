@@ -15,6 +15,7 @@ Find your need below, or type it in the **search** box (++slash++). Each line le
 | [Fix a Dwarf whose IP changed](connect.md#ip-changed) | Lite |
 | [Know which Dwarf is which on the table](connect.md#identify) | Hub |
 | [Hide or reorder Dwarfs on the dashboard](connect.md#dashboard) | Lite |
+| [Remove a Dwarf I swapped or sold](connect.md#remove) | Lite |
 | [Link a Dwarf between Lite and Scope Archive](connect.md#link) | Hub |
 
 ## :material-star-shooting: Choose and plan targets { #plan }
@@ -33,6 +34,7 @@ Find your need below, or type it in the **search** box (++slash++). Each line le
 | I want to… | App |
 |---|---|
 | [Take pictures now, by hand](capture.md#live) | Lite |
+| [Check the raw images while capturing](capture.md#raw-images) | Lite |
 | [Create a program and run it later](capture.md#program) | Lite |
 | [Stop a capture at a given time](capture.md#end-time) | Lite |
 | [Use the Dwarf's own schedule (works without the PC)](capture.md#native) | Lite |
@@ -100,6 +102,9 @@ Find your need below, or type it in the **search** box (++slash++). Each line le
 | [Find tonight's eclipsing binary minima / pulsating star maxima](photometry.md#minima) | Lite |
 | [Check the exposure before the session](photometry.md#check-exposure) | Siril script |
 | [Measure a variable star's light curve](photometry.md#measure) | Scope Archive → Siril script |
+| [Measure it without opening Siril](photometry.md#auto) | Scope Archive |
+| [Follow a star's O–C over the nights](photometry.md#oc) | Scope Archive |
+| [Send a curve to the AAVSO](photometry.md#aavso) | Scope Archive |
 | [See a star's light curves, all sessions together](photometry.md#results) | Scope Archive |
 
 ## :material-cellphone-link: Watch, share and work remotely { #remote }
@@ -117,6 +122,7 @@ Find your need below, or type it in the **search** box (++slash++). Each line le
 | I want to… | App |
 |---|---|
 | [Update an app, or go back to the previous version](maintain.md#update) | Hub |
+| [Update the Hub itself](maintain.md#update-hub) | Hub |
 | [Start the apps automatically and restart them if they crash](maintain.md#autostart) | Hub |
 | [Read the logs](maintain.md#logs) | Lite |
 | [Translate the apps into my language](maintain.md#language) | Lite, Scope Archive |

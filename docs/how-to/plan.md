@@ -13,6 +13,10 @@ tags:
 
 The targets well placed tonight, each with its picture, an Aladin button and a plan button. Sections group the new targets, the ones you started and the ones already well covered by your archive.
 
+Each card has an **altitude chart** of the target over the night.
+
+**Timezone of a location:** set it in Scope Archive's Settings, with your observation locations (e.g. `Europe/Paris`; **Guess from the coordinates** fills it). The Dwarf's FITS files carry no timezone, so this is what dates them correctly. Empty = the PC's time.
+
 ## Plan a target — or a whole night — on a Dwarf { #plan-a-target }
 
 **Apps:** Scope Archive → Dwarfium Lite (*Plan a target* page)

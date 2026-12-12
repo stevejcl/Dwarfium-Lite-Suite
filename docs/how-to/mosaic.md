@@ -20,7 +20,7 @@ The catalog's **Mosaic Inspector** then shows the tiles' footprints and composit
 
 ## Plan a Milky Way mosaic { #milky-way-planner }
 
-**App:** Dwarfium Lite → `/mosaic-planner-en` (or `-fr`), works from a phone
+**App:** Dwarfium Lite → a Dwarf's **Programs** page, or `/mosaic-planner` (add `?lang=fr` to open it in a given language); works from a phone
 
 1. Pick a **Site** or use the browser's location.
 2. The sky chart shows the twilight, the galactic plane and the Moon.

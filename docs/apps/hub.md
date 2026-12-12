@@ -21,6 +21,8 @@ tags:
 | LAN access | Scope Archive reachable from other devices | [Phone](../how-to/remote.md#phone) |
 | Launcher and watchdog | **Start with the hub**, **Restart automatically**, **Start the hub with Windows** | [Autostart](../how-to/maintain.md#autostart) |
 
+The Hub also **updates itself** from its header. → [Update the Hub](../how-to/maintain.md#update-hub)
+
 ## Dwarfs tab
 
 The Dwarfs of Lite and Scope Archive side by side, matched by their **ID** (last 6 characters of the MAC address). Link them, copy name / IP / ID across, create a Dwarf missing on one side, flash a Dwarf's light to identify it. Can also work on another installation's Lite through its shared folder.

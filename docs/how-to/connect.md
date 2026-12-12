@@ -78,3 +78,9 @@ The tab lists the Dwarfs of both apps side by side and says what to do:
 | **Not the same Dwarf!** / **Broken link** | Unlink, or link to the right one |
 
 Lite's side is only changed while Lite is stopped (the Hub asks).
+
+## Remove a Dwarf { #remove }
+
+**App:** Dwarfium Lite → the Dwarf's **Settings** → **Remove this Dwarf** (at the bottom)
+
+After swapping or selling a Dwarf. Once confirmed, it is disconnected, taken off the dashboard and out of `devices.json`, with its display preferences and any pending schedule. Its config files stay on the disk and nothing changes on the Dwarf, so it can be paired again.

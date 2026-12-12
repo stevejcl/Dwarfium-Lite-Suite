@@ -18,7 +18,8 @@
 | `/sites`, `/pairing`, `/manual-config` | Sites, Bluetooth pairing, manual configuration |
 | `/plan-target` | Plan a target (opened by Scope Archive) |
 | `/catalog` | DSO catalog, sky map, mosaic planner |
-| `/mosaic-planner-en`, `/mosaic-planner-fr` | Milky Way mosaic planner |
+| `/mosaic-planner` | Milky Way mosaic planner |
+| `/program-schedule` | Programs and native schedules of every Dwarf |
 | `/watch`, `/watch/<dwarf>` | Watch mode (read-only) |
 | `/wake-dwarf` | Wake up a Dwarf from the phone |
 | `/logs` | Live log |

@@ -19,6 +19,16 @@ tags:
 !!! note "Live view needs FFmpeg"
     The RTSP live view uses FFmpeg. Without it, the Dwarf's page and the log file say so.
 
+## Check the raw images while capturing { #raw-images }
+
+**App:** Dwarfium Lite → a Dwarf's page → **Raw images of the running capture** (button in the header)
+
+The stacked image can hide a problem. This page shows the Dwarf's small JPG of **each shot**, newest first, with a large view on a click: trails, clouds or lost tracking show up while there is still time to act.
+
+- The button appears with the **first stacked image** and disappears when the capture ends.
+- The page looks for new images by itself. It only reads from the Dwarf.
+- It belongs to the control app: [Watch mode](remote.md#watch) doesn't have it.
+
 ## Follow the stacking full screen { #full-screen }
 
 **App:** Dwarfium Lite → the full-screen button of a Dwarf's card, or **Full screen** in its camera section
@@ -27,6 +37,7 @@ tags:
 - **Over it:** the Dwarf and its target, *10 stacked · 12/20 taken · ends at 23:45*, the camera, exposure, gain and filter. **ⓘ** hides them (remembered by the browser).
 - **Display adjustments** (the sliders button): brightness, contrast, saturation, black point, gamma, Reset. They belong to the Dwarf — its [watch views](remote.md#watch) show the image adjusted the same way — and change nothing on the Dwarf or in the files.
 - **Zoom**: mouse wheel or pinch, drag to move, double click or double tap to reset. Each viewer zooms on their own.
+- **Mosaic**: the latest stacked image of the panel being shot.
 - **DWARF mini**: the only one stacking with both cameras; the other one shows small in a corner — a click swaps them, a button hides it.
 - During a [megastack](#megastack), its stack and its progress.
 - The full-screen button of the browser, and **✕** to go back.
@@ -66,6 +77,8 @@ If the requested count isn't reached by then, the capture stops cleanly instead 
 | Same as | — | The DwarfLab app's own scheduling |
 
 - **Add a target** (catalog and altitude chart available, *Next free slot*), then **Sync to device**.
+- **Variable star** (minimum / maximum), as in the program editor: target, start and end around the event, and the photometry filter. Shown once [variable stars are turned on](photometry.md#minima) from the Programs page.
+- **Keep in my objects** adds the target to [My objects](plan.md#my-objects) when the task is added.
 - The list shows every schedule on the Dwarf with its state (Planned, In progress, Completed, Expired) and each target's progress; delete one, **View** a completed task, **Check** a failed one.
 - Dwarf offline or busy? The schedule is kept as **Pending** — a banner offers **Sync now**, or it is sent automatically at the next connection.
 
@@ -83,6 +96,8 @@ With two or more Dwarfs of the same model, choose **Any Dwarf 3 (auto)** (or the
 **App:** Dwarfium Lite → Programs → **Results** tab → **Force resume**
 
 After a network drop, a run can be marked as failed while the Dwarf is still capturing its target. *Force resume* follows it again to its end.
+
+**Capture ended while Lite was closed** (or the PC froze): Lite checks that the Dwarf saved its final file (`.fits`, or `.zip` for a mosaic) and that it is complete. If so, the program is **Done** with the real count (*ended at 504/540*), even short of the plan; if not, it stays an error.
 
 Most of the time you won't need it. **Once the Dwarf has started the capture, only three things end it: its normal end (or the end time), the Dwarf's own stop (battery, limit…), or your Stop.**
 

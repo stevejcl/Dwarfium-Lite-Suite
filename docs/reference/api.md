@@ -301,10 +301,12 @@ From a web page, `/js/dwarf-scheduler.js` builds a native schedule from a list o
 | Address | |
 |---|---|
 | `/catalog` | DSO catalog page |
-| `/mosaic-planner-en`, `/mosaic-planner-fr` | Milky Way planner |
+| `/mosaic-planner` | Milky Way planner |
 | `/plan-target` | Plan a target (opened by Scope Archive) |
-| `/Program-en`, `/Program-fr`, `/Program-en/{dwarfUid}` | Programs and native schedules of every Dwarf |
+| `/program-schedule` | Programs and native schedules of every Dwarf (`?dwarf_uid=…`) |
 | `/wake-dwarf` | Wake up a Dwarf from the phone |
+
+`?lang=fr` shows the planner or the programs overview in that language, for that page only. The former `/mosaic-planner-fr` and `/Program-fr/{dwarfUid}` links still redirect.
 
 ## Scope Archive's side
 

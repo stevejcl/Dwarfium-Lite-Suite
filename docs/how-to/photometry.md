@@ -71,6 +71,17 @@ What it takes care of:
     2. **📡 Load Dwarfium JSON**, then **Resume (keep the files)**.
     3. **🚀 Build Sessions** picks up from the plate solve, skipping the images already solved.
 
+!!! tip "Rejected frames"
+    Tick **Include failed frames** to also measure the frames the Dwarf rejected from its stack. They are flagged `failed_frame` in the CSV, and one whose sky background is far above the others' is left out.
+
+## Measure without opening Siril { #auto }
+
+**App:** Scope Archive → Explore → a session → **Photometry (auto)**
+
+The same measure, run in the background: Scope Archive drives Siril (1.4 or later) itself. You are asked once for the star, a **working folder on this PC** (useful when the archive is on a slow drive), where `siril-cli` is, the AAVSO sequence and whether to keep saturated images.
+
+Steps, progress and log are shown, with a **Stop** button. The results go to the Photometry tab; the session's earlier ones are moved to `previous/`.
+
 ## Time of maximum or minimum, and O–C { #extrema }
 
 At the end of the measure, the script times each **maximum** (pulsating star) or **minimum** (eclipsing binary) inside the session, from the star's elements: [your own](#minima) when you typed them in, else VSX's (period, epoch):
@@ -95,3 +106,19 @@ Without a known period (VSX unreachable), only the session's own extremum is tim
 The results are archived at the archive's root, by star: `_PHOTOMETRY/<star>/<session>/`. The tab shows the session's times of maximum / minimum, its curve and its CSV. Above it is the **combined curve** of all the star's sessions, from every backup drive: each session is offset onto the others through their common comparison stars. **Refresh** reads them again.
 
 The files open on the PC: from a phone, these buttons say *Available on Desktop only*.
+
+## Follow a star's O–C over the nights { #oc }
+
+**App:** Scope Archive → Explore → **Photometry** tab
+
+The **O–C diagram** puts together the times of maximum / minimum of all the star's sessions, from every drive, recomputed against one set of elements ([yours](#minima) if typed in, else the latest session's), one colour per instrument.
+
+It gives the mean O–C or, once the nights span 50 cycles or more, a fitted line and **corrected elements** to type into Dwarfium Lite. The diagram and its CSV (`oc_<star>`) are saved next to the star's sessions.
+
+## Send a curve to the AAVSO { #aavso }
+
+**Apps:** Siril script or Photometry (auto), then Scope Archive → **Photometry** tab → **Export for the AAVSO**
+
+1. Measure with **AAVSO sequence** ticked: the comparison stars are then the AAVSO's. A star without one falls back to other stars, and that curve can't be exported.
+2. **Export for the AAVSO** writes `aavso_<star>.txt` (Extended format, green channel TG, untransformed). Your AAVSO observer code is asked once; cloudy and saturated images are left out.
+3. Upload it on the AAVSO's portal, *File* mode, and check it before *Submit*.

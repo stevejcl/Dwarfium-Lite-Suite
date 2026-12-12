@@ -41,8 +41,10 @@ One card per Dwarf: connected or not, battery, sensor temperature, free space, t
 | Sites | `/sites` | [Sites](../how-to/connect.md#sites) |
 | Pairing / manual config | `/pairing`, `/manual-config` | [Add a Dwarf](../start/first-dwarf.md) |
 | Plan a target | `/plan-target` (opened by Scope Archive) | [Plan](../how-to/plan.md#plan-a-target) |
+| Programs overview | `/program-schedule` | — |
+| Raw images | `/session/<dwarf>/raw` | [Raw images](../how-to/capture.md#raw-images) |
 | DSO catalog | `/catalog` | [Catalog page](../how-to/plan.md#catalog-page) |
-| Milky Way planner | `/mosaic-planner-en`, `/mosaic-planner-fr` | [Milky Way](../how-to/mosaic.md#milky-way-planner) |
+| Milky Way planner | `/mosaic-planner` | [Milky Way](../how-to/mosaic.md#milky-way-planner) |
 | Watch mode | `/watch` | [Watch](../how-to/remote.md#watch) |
 | Wake up from the phone | `/wake-dwarf` | [Wake up](../how-to/connect.md#wake-up) |
 | Logs | `/logs` | [Logs](../how-to/maintain.md#logs) |
