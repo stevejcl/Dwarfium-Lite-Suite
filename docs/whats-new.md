@@ -97,6 +97,7 @@ The highlights of the latest versions, with the page that explains them. Every d
 
 ## Dwarfium Hub
 
+- **0.1.6**: **Synchronize** also copies the **spots** of your sites, with their horizon. → [Laptop](how-to/remote.md#laptop)
 - **0.1.5**: the Hub **updates itself**, and can go back; the apps it started keep running. → [Update the Hub](how-to/maintain.md#update-hub)
 - **Installations** tab: home and Tailscale instances, FTP reachability. → [Remote site](how-to/remote.md#remote-site)
 - **Dwarfs** tab: link, create, identify. → [Link](how-to/connect.md#link)

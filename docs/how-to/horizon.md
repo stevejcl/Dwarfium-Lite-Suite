@@ -95,6 +95,13 @@ The chart uses the spots of the Sites **within 2 km** of the Dwarf's location (i
 | [Catalog page, sending to the Dwarfs](plan.md#share) | Each target's slot stays inside its visibility from the Dwarf's spot |
 | [Milky Way planner](mosaic.md#milky-way-planner) | The sky limit of the tiles |
 
+## Copy the spots to another installation { #copy }
+
+**App:** Dwarfium Hub → **Synchronize**
+
+The spots missing on one of two Lite installations (home PC, laptop, mini PC) are copied with their horizon, both ways. The photos in `horizon_captures/` stay where they were taken.
+→ [Take a laptop to the field](remote.md#laptop)
+
 ## Use the horizon in Stellarium { #stellarium }
 
 **App:** Dwarfium Lite → **Sites** → *Spots and horizons* → the globe button of a spot (**Export to Stellarium**)
