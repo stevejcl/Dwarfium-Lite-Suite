@@ -62,6 +62,16 @@ The highlights of the latest versions, with the page that explains them. Every d
 
 ## Dwarfium Scope Archive
 
+### V3.4.9 — December 2026
+
+- **MTP Device** (DWARF II): the files are now really copied and checked, straight to one of the Dwarf's backup drives, and the session is registered there. The **RESTACKED** and **STARTRAILS** sessions are listed too. → [MTP](how-to/archive.md#mtp)
+- **Quality score**: the sharpness of the stars counts, with the star size (FWHM) and roundness shown; a more gradual exposure scale. A score already given only changes when the session is scored again. → [Quality](how-to/explore.md#quality)
+- **Disconnected network drives** no longer freeze the pages: a message says the drive can't be reached.
+- **Transfer**: the free space is checked before each session, and a failed transfer says why, its message staying until closed. → [Back up](how-to/archive.md#transfer)
+- **Repair and merge**: the free space is checked before anything is removed or copied, and a session is marked repaired only once its files are back on the Dwarf. → [Repair](how-to/capture.md#repair), [Merge](how-to/mosaic.md#stitch)
+- **Prepare for Siril** with many sessions (900+): shown page by page, the file generated in the background. → [Siril](how-to/process.md#siril)
+- Siril script: the **Build failed** message shows the command that failed, its error and where the log is.
+
 ### V3.4.7 – V3.4.8 — November and December 2026
 
 - **Timezone per observation location**, and an **altitude chart** for each target of *What to shoot tonight*. → [Tonight](how-to/plan.md#tonight)
