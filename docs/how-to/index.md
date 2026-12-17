@@ -27,6 +27,11 @@ Find your need below, or type it in the **search** box (++slash++). Each line le
 | [Pick a target from the catalog and see its best slot](plan.md#catalog) | Lite |
 | [Take the target from Stellarium](plan.md#stellarium) | Lite |
 | [Use the big catalog page / my Dwarf list](plan.md#catalog-page) | Lite |
+| [Share tonight's targets between several Dwarfs](plan.md#share) | Lite |
+| [Take my trees and roofs into account (spots and horizons)](horizon.md#create) | Lite |
+| [Capture my horizon with a Dwarf](horizon.md#capture) | Lite |
+| [Know from which place a target is visible the longest](horizon.md#best-spot) | Lite |
+| [Use my horizon in Stellarium](horizon.md#stellarium) | Lite |
 | [Import a Telescopius plan](plan.md#telescopius) | Lite |
 
 ## :material-camera-iris: Capture and schedule { #capture }

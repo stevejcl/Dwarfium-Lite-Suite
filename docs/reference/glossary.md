@@ -3,6 +3,12 @@
 Site
 :   A place you observe from: a Wi-Fi network, a location and a timezone. Created once in Dwarfium Lite (`/sites`), picked everywhere. Every time shown for a Dwarf is in its Site's timezone.
 
+Spot
+:   A place of a Site where you set a Dwarf down, with its horizon. → [Spots and horizons](../how-to/horizon.md)
+
+Horizon
+:   The height of the trees and roofs all around a spot, one altitude per degree of azimuth. A target below it is hidden.
+
 Program
 :   A list of steps (goto, calibration, focus, capture…) that **Dwarfium Lite** runs on a Dwarf at a given time. Stored as a JSON file that moves through `ToDo` → `Current` → `Done` / `Error`. Lite must be running. → [Programs](../how-to/capture.md#program)
 
@@ -13,7 +19,7 @@ Scheduler
 :   Dwarfium Lite's background loop that starts due programs. Can be switched on / off per Dwarf (**Scheduler active**).
 
 Best slot
-:   The part of the night when a target is above your minimum altitude in a dark enough sky, highlighted on the altitude chart.
+:   The part of the night when a target is above your minimum altitude (and the spot's horizon) in a dark enough sky, highlighted on the altitude chart.
 
 Tonight's plan
 :   A list of targets (5 by default) built in Scope Archive's *What to shoot tonight*, chained over the night by Lite's *Plan a target* page.

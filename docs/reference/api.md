@@ -19,6 +19,8 @@ Dwarfium Lite answers a small HTTP / JSON API on its own port, next to its pages
 | `GET` | [`/api/app-info`](#app-info) | Which app and version answers on this port | Hub |
 | `GET` | [`/api/dwarfs`](#dwarfs) | The Dwarfs and their state | catalog, planners |
 | `GET` | [`/api/sites`](#sites) | The Sites (location, timezone) | Milky Way planner |
+| `GET` | [`/api/spots?dwarfUid=`](#spots) | A Dwarf's location and the spots around it | catalog |
+| `GET` | [`/api/assigned`](#assigned) | What each Dwarf already has to do | catalog |
 | `GET` | [`/api/programs`](#programs) | Each Dwarf's programs and native schedule | Program page |
 | `POST` | [`/api/program`](#program) | Save (and optionally start) a program | Milky Way planner, *Plan a target* |
 | `POST` | [`/api/schedule`](#schedule) | Send a native schedule to a Dwarf | catalog, *Plan a target* |
@@ -42,7 +44,7 @@ Dwarfium Lite answers a small HTTP / JSON API on its own port, next to its pages
 | `400` | Invalid JSON or a missing / wrong field (the message names it) |
 | `403` | Endpoint reserved to this computer |
 | `404` | Unknown `dwarfUid`, or no Dwarf of an `auto:` model |
-| `409` | The Dwarf can't do it now (offline, busy) |
+| `409` | The Dwarf can't do it now (offline, busy, or a task already there at that time) |
 | `502` | The Dwarf refused the command (`reason` gives its error code) |
 
 **Times** — programs are scheduled in the Dwarf's **Site** time. A tool running in another timezone sends absolute instants (`startEpochMs`, `endEpochMs`) rather than wall-clock strings.
@@ -82,6 +84,7 @@ The paired Dwarfs, read from memory (what the dashboard shows).
 | `connected` | Lite is connected to it now |
 | `busy` | A command or a program is running on it |
 | `hasPending` | A native schedule waits to be sent to it |
+| `exposures` | The Tele exposures this model accepts, by name (`"60"`, `"1/30"`…) |
 | `virtual` | Only on `auto:` entries (no `ip`) |
 
 ## `GET /api/sites` { #sites }
@@ -89,8 +92,34 @@ The paired Dwarfs, read from memory (what the dashboard shows).
 The Sites that have a location. The Wi-Fi name and password are never returned.
 
 ```json
-{"sites": [{"name": "Home", "latitude": 48.85, "longitude": 2.35, "timezone": "Europe/Paris"}]}
+{"sites": [{"name": "Home", "latitude": 48.85, "longitude": 2.35, "timezone": "Europe/Paris",
+            "spots": [{"name": "Terrace", "horizon": [24.2, 23.0, "…"]}]}]}
 ```
+
+`horizon` holds 360 altitudes in degrees, one per degree of azimuth (0 = North, 90 = East). → [Spots and horizons](../how-to/horizon.md)
+
+## `GET /api/spots?dwarfUid=<uid>` { #spots }
+
+Where that Dwarf is set up, and the spots of the Sites within 2 km.
+
+```json
+{"latitude": 48.85, "longitude": 2.35, "site": "Home",
+ "spots": [{"site": "Home", "name": "Terrace", "horizon": [24.2, 23.0, "…"]}]}
+```
+
+A Dwarf without a location answers `null` values and no spots. Unknown `dwarfUid`: `404`.
+
+## `GET /api/assigned` { #assigned }
+
+The tasks still to come on each Dwarf: its native schedule, and the one waiting to be sent.
+
+```json
+{"devices": [{"dwarfUid": "DWARF3_A1B2C3", "name": "Dwarf 3",
+              "tasks": [{"name": "M 31", "ra": 0.7123, "dec": 41.269,
+                         "start": 1761334200000, "end": 1761348600000, "source": "device"}]}]}
+```
+
+`source`: `device` (on the Dwarf; read live when it is connected and free, else the last read) or `pending` (waiting to be sent).
 
 ## `GET /api/programs` { #programs }
 
@@ -219,6 +248,10 @@ Times are instants in milliseconds. A task may carry a `catalogMeta` block (the 
 | `deferred` | Starts in more than ~12 h: the Dwarf would refuse it yet. Kept, sent automatically from `syncAt` (ms) |
 | `pending` | The Dwarf is offline: sent at its next connection (or *Sync now*) |
 | `busy_pending` | The Dwarf is busy: kept as pending, not raced |
+
+A schedule kept while another one waits is **added** to it when their tasks don't overlap (`"merged": true`), otherwise it replaces it.
+
+Refused by Lite when a task overlaps one already on the Dwarf: status `409`, `{"ok": false, "error": "overlap", "reason": "…"}`.
 
 Refused by the Dwarf: status `502`, `{"ok": false, "error": "…", "reason": "CODE_SHOOTING_SCHEDULE_TIME_CONFLICT"}` (its own error code).
 

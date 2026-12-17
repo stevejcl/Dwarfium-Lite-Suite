@@ -6,7 +6,7 @@ Dwarfium Lite serves a few JavaScript files at `/js/…`. The [catalog page](../
 |---|---|---|---|
 | [`dwarf-scheduler.js`](#dwarf-scheduler) | ES module | **yes** | Builds a native schedule from a list of targets, and opens the *Program session to the Dwarf* panel that sends it |
 | [`app.js`](#app-js) | ES module | example | Wires a "program the ticked targets" button to the panel |
-| [`dwarf-selection.js`](#catalog-only) | classic script | catalog only | *My Dwarf list* (up to 5 objects) |
+| [`dwarf-selection.js`](#catalog-only) | classic script | catalog only | *My Dwarf list* (up to 10 objects) |
 | [`renderMosaic_dwarf.js`](#catalog-only) | classic script | catalog only | The catalog's Dwarf mosaic planner |
 
 ---
@@ -22,7 +22,9 @@ import { openDwarfProgramPanel, buildDwarfShootingSchedule } from 'http://<PC>:8
 Opens the **Program session to the Dwarf** panel over the page:
 
 - the targets, each with its time slot — untick one and the others re-flow;
-- **Target Dwarf**: the Dwarfs read from `/api/dwarfs`, `auto:` entries included;
+- **Target Dwarf**: the Dwarfs read from `/api/dwarfs`, `auto:` entries included, and **All Dwarfs — share the targets automatically** with two or more;
+- the Dwarf's **spot**, from `/api/spots`: its horizon limits the slots → [Spots and horizons](../how-to/horizon.md);
+- what each Dwarf already has to do, from `/api/assigned`: the slots go around it;
 - **Keep these targets in astro_dwarf_session's catalog** — remembered;
 - **⇪ Send to bridge** → `POST /api/schedule`, then the result: sent, pending, deferred, or the Dwarf's refusal code;
 - **⧉ Copy JSON** / **⬇ Download .json** — the schedule as built;
@@ -63,10 +65,11 @@ await fetch('/api/schedule', {
 
 The Dwarf has one camera: it refuses tasks whose slots overlap. So the targets are not given their whole visibility window, but **consecutive slots**:
 
-1. The target that sets first goes first: they are sorted by `usableEnd`.
-2. The night, from the earliest `usableStart` to the latest `usableEnd`, is shared out in **equal slots**, **5 min apart** (the Dwarf needs that time to slew and calibrate).
-3. The first slot never starts less than 5 min from now.
-4. Slots shorter than 1 min: no task at all.
+1. Each slot stays **inside its target's window** (`usableStart` to `usableEnd`, narrowed by the spot's horizon), **5 min apart**: the Dwarf needs that time to slew and calibrate.
+2. The order kept is the one that places the most targets, with the most balanced slots.
+3. The tasks already on the Dwarf, or waiting for it, are left free.
+4. The first slot never starts less than 5 min from now.
+5. A target with less than 10 min left in its window is not sent.
 
 Each task is sent with `count: 0` (shoot until the end of its slot) and only the **names** of the exposure, gain and filter. Lite turns them into the Dwarf's own indexes when it sends the schedule.
 
@@ -115,7 +118,7 @@ A small example of how to use `openDwarfProgramPanel`. When the page has a `#btn
 
 | File | Calls | Remembers (browser storage) |
 |---|---|---|
-| `dwarf-selection.js` — *+ Dwarf list*, *Dwarf list (n/5)*, *Program to the Dwarf* | `openDwarfProgramPanel` | `dso_dwarf_selection` (the list) |
+| `dwarf-selection.js` — *+ Dwarf list*, *Dwarf list (n/10)*, *Program to the Dwarf* | `openDwarfProgramPanel` | `dso_dwarf_selection` (the list) |
 | `renderMosaic_dwarf.js` — the *Planner → Dwarf* mosaic planner, *Send to Dwarf* | `GET /api/dwarfs`, `POST /api/program` (one per tile, with `startEpochMs`, and `setup_camera` for the Dwarf's own mosaic) | `dso_mosaic_mode`, `mosaicPlan_dwarf` |
 
 Fields of view used by the mosaic planner (degrees):
@@ -133,5 +136,7 @@ Fields of view used by the mosaic planner (degrees):
 | `dso_dwarf_bridge_url` | Dwarfium Lite's address in the panel |
 | `dso_dwarf_keep_in_catalog` | The *Keep in catalog* box |
 | `dso_dwarf_selection` | *My Dwarf list* |
+| `dso_dwarf_last_uid`, `dso_dwarf_spot` | The last Dwarf chosen, the spot of each Dwarf |
+| `dso_dwarf_share_off` | The Dwarfs left out of the automatic sharing |
 | `dso_mosaic_mode` | Catalog planner: ASIAIR or Dwarf |
 | `mosaicPlan_dwarf` | Last Dwarf mosaic plan |

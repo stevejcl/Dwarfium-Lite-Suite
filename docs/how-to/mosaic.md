@@ -22,8 +22,8 @@ The catalog's **Mosaic Inspector** then shows the tiles' footprints and composit
 
 **App:** Dwarfium Lite → a Dwarf's **Programs** page, or `/mosaic-planner` (add `?lang=fr` to open it in a given language); works from a phone
 
-1. Pick a **Site** or use the browser's location.
-2. The sky chart shows the twilight, the galactic plane and the Moon.
+1. Pick a **Site** or use the browser's location. With a Site, choose a [**spot**](horizon.md) too: its horizon becomes the sky limit.
+2. The sky chart shows the twilight, the galactic plane and the Moon. With a spot, its horizon is the red line: green is usable sky, pale red is high enough but hidden. Tiles are scheduled only where the sky is free (the [foreground pass](#foreground) keeps its own low limit).
 3. Center a grid of tiles sized to your Dwarf's **Wide** field (EQ or Alt-Az framing); set each tile's exposure and count.
 4. Check the **Moon** per tile (position, altitude, phase at that tile's time).
 5. **Send**: one program per tile, named `MW Tile R1C1`, `MW Tile R1C2`… in Lite's scheduler.
