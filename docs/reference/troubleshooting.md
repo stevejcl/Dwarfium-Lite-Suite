@@ -21,6 +21,12 @@
 ??? question "*Available on Desktop only* on the phone"
     That button needs the PC: a Windows folder or file dialog, or a folder or file opened in Windows Explorer. Do it in the app's window on the PC. → [Phone](../how-to/remote.md#phone)
 
+??? question "*Cannot compute a horizon: install…*"
+    Lite run from its source code lacks a package: `pip install -r requirements.txt` (for `dwarf_python_api`: `requirements-local.txt`), then restart it.
+
+??? question "No *Spot* choice in the altitude chart or the catalog"
+    The Dwarf has no spot within 2 km: check the location in its **Settings** (**Apply from site**) and the Site's. → [Spots](../how-to/horizon.md#best-spot)
+
 ??? question "Siril closed the connection during Build Sessions"
     Siril was closed or crashed, but the files made so far are kept. Start Siril again, then **Load Dwarfium JSON** → **Resume (keep the files)** → **Build Sessions**. → [Variable stars](../how-to/photometry.md#measure)
 

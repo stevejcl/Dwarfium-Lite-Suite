@@ -22,7 +22,8 @@ A Site = a Wi-Fi network + a location + a timezone. Create one per place you obs
 
 - pairing and manual configuration take the Site's Wi-Fi;
 - a Dwarf's **Settings** → **Apply from site** fills its location and Wi-Fi;
-- every time shown and typed for that Dwarf is in its Site's timezone (handy for a remote site in another timezone).
+- every time shown and typed for that Dwarf is in its Site's timezone (handy for a remote site in another timezone);
+- each Site can hold several [spots with their horizon](horizon.md) (terrace, bottom of the garden…).
 
 ## Wake up a Dwarf that no longer answers { #wake-up }
 

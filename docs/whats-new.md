@@ -7,6 +7,15 @@ The highlights of the latest versions, with the page that explains them. Every d
 
 ## Dwarfium Lite
 
+### 3.2.11 — December 2026
+
+- **Spots and horizons**: give each Site the places where you set the Dwarf down, with the height of the trees and roofs around. The altitude chart tells from which one a target is visible the longest. → [Spots and horizons](how-to/horizon.md)
+- **Capture the horizon with a DWARF 3 or a DWARF mini**: photos all round, the horizon found in them, checked and corrected by you. Or import a `.hrz` file. → [Capture the horizon](how-to/horizon.md#capture)
+- **Export to Stellarium**: a spot as a landscape. → [Stellarium](how-to/horizon.md#stellarium)
+- **Catalog page**: the targets shared between several Dwarfs, by hand or automatically, each from its spot and without overlap. *My Dwarf list* holds 10 objects, and the page has its button in the app. → [Several Dwarfs](how-to/plan.md#share)
+- **Pick from catalog**: the time each target stays visible tonight, per spot. → [Catalog](how-to/plan.md#catalog)
+- **Milky Way planner**: the spot's horizon as the sky limit. → [Milky Way](how-to/mosaic.md#milky-way-planner)
+
 ### 3.2.7 – 3.2.10 — November and December 2026
 
 - **Raw images of the running capture**, shot by shot, to spot trails or clouds while it runs. → [Raw images](how-to/capture.md#raw-images)

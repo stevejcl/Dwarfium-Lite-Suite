@@ -37,7 +37,8 @@ When an app runs in its own window, the other app's pages open **in that window*
 | `GET /api/app-info` | `{"app", "name", "version"}` |
 | `GET /api/identify?ip=` | Flash a Dwarf's ring light |
 | `POST /api/schedule`, `/api/program` | Send targets (catalog page, Milky Way planner, *Plan a target*) |
-| `GET /api/sites` | Sites |
+| `GET /api/sites` | Sites, with their spots |
+| `GET /api/spots`, `/api/assigned` | A Dwarf's spots; what each Dwarf already has to do |
 | `POST /api/megastack` | Megastack on the Dwarf |
 | `POST /api/open-page` | Show one of Lite's pages in its window |
 

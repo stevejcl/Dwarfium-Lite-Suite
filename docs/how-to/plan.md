@@ -40,8 +40,8 @@ Then, on the *Plan a target* page:
 
 **App:** Dwarfium Lite → program editor or native schedule editor
 
-- **Pick from catalog** — ~880 objects (Messier, NGC, IC, Caldwell, bright stars), plus your favourites, recent targets and own objects ([below](#my-objects)): search by name, filter by type, with the highest altitude reached in the dark that night. The ⓘ next to the title shows the help and the catalog files.
-- **Altitude chart** — the target's height over the night with the Sun (darkness) and the Moon (phase, distance), and its compass direction. Set the darkness level and the minimum altitude; the **best slot** is highlighted.
+- **Pick from catalog** — ~880 objects (Messier, NGC, IC, Caldwell, bright stars), plus your favourites, recent targets and own objects ([below](#my-objects)): search by name, filter by type. The **Visible** column gives the longest time the target stays visible tonight in a dark sky, above the **minimum altitude** (20° by default) and the [spot's horizon](horizon.md): choose a spot above the list, or all of them (the best one, named). **Visible at least** keeps only the targets with enough time. The ⓘ next to the title shows the help and the catalog files.
+- **Altitude chart** — the target's height over the night with the Sun (darkness) and the Moon (phase, distance), and its compass direction. Set the darkness level and the minimum altitude; the **best slot** is highlighted. With [spots](horizon.md#best-spot), it tells from which one the target is visible the longest.
 - **Use best slot** fills the start and end times; a click on the curve sets the start time.
 - In the native schedule editor, the targets already added are drawn in red, so the next one fits in the gaps.
 
@@ -70,13 +70,30 @@ Set *Stellarium IP* and *Stellarium port* in the Dwarf's **Settings** (Stellariu
 
 ## Use the catalog page and my Dwarf list { #catalog-page }
 
-**App:** Dwarfium Lite → `/catalog` (open `http://<PC>:8090/catalog`, also from a phone)
+**App:** Dwarfium Lite → **JD Catalog** button (dashboard and Programs page), or `/catalog` (open `http://<PC>:8090/catalog`, also from a phone)
 
 A large DSO catalog with a sky map, a *Best of Tonight* plan and a mosaic planner.
 
-- **+ Dwarf list** on an object's detail pane adds it to your list (5 objects at most). The **Dwarf list (n/5)** chip opens it → **Program to the Dwarf**: the objects are planned for tonight at the active site and sent to Lite. Objects not usable tonight are named and left out.
+- **+ Dwarf list** on an object's detail pane adds it to your list (10 objects at most). The **Dwarf list (n/10)** chip opens it → **Program to the Dwarf**: the objects are planned for tonight and [sent to one or several Dwarfs](#share).
 - When sending, **Keep these targets in astro_dwarf_session's catalog** adds objects that aren't in the shared catalog (Sharpless, LDN, LBN, vdB…) to `catalog_add_on.json`, so they show up in *Pick from catalog* too.
 - Choose a specific Dwarf, or **Any Dwarf 3 (auto)** — see [any free Dwarf](capture.md#any-dwarf).
+
+## Share tonight's targets between several Dwarfs { #share }
+
+**App:** Dwarfium Lite → `/catalog` → *Best of Tonight* or *My Dwarf list* → **Program session to the Dwarf**
+
+1. Choose the **Dwarf**, then its [**spot**](horizon.md) (remembered per Dwarf). The times are computed for that Dwarf's location, above 20° and the spot's horizon.
+2. Each target says whether it is visible, partly masked or masked on its slot. Untick what you don't want: the others re-flow.
+3. **Send**. The panel stays open and marks the targets sent: pick the next Dwarf for the rest.
+
+**Or let Lite share them:** with two Dwarfs or more, choose **All Dwarfs — share the targets automatically** in the Dwarf list, tick the Dwarfs taking part and give each its spot. Each target goes to a Dwarf that sees it, so that the most targets are shot; **Send** sends one schedule to each Dwarf.
+
+- The slots go around the tasks already on a Dwarf or waiting for it: nothing overlaps.
+- A target that doesn't get at least 10 minutes in its window is not sent, and the panel says why.
+- A Dwarf only gets targets whose exposure it has (a DWARF II stops at 15 s), and the VIS filter only goes to a DWARF 3.
+
+!!! note "Needs the Dwarf's location"
+    The spots offered are those of the Sites within 2 km of the location in the Dwarf's **Settings**. With **Any Dwarf 3 (auto)** the Dwarf is only known when sending, so there is no spot.
 
 ## Import a Telescopius plan { #telescopius }
 

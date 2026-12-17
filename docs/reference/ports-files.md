@@ -32,6 +32,8 @@
     |---|---|
     | `devices.json`, `config_*.py` / `config_*.ini` | Your Dwarfs |
     | `Devices_Sessions/<dwarf>/Astro_Sessions/{ToDo,Current,Done,Error}/` | Programs |
+    | `sites.json`, `spots.json` | Your Sites; their spots and horizons |
+    | `horizon_captures/` | The photos of your horizon captures (zip) |
     | `end_of_night.json` | After the session / end of the night settings |
     | `task_check_cache.json` | View / Check results |
     | `~/.astro_dwarf_session/catalog_add_on.json` | Your own objects (*My objects*, the catalog page's) — next to Scope Archive's catalog instead when it is installed side by side |
