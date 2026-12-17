@@ -32,7 +32,18 @@ The buttons are greyed while Scope Archive isn't running. When it runs as an app
 The transfer goes on in the background: browse other pages meanwhile (a badge in the menu shows progress). Closing the app stops it. **Restore** copies the other way, backup → Dwarf.
 
 !!! note "DWARF II"
-    No USB drive access on the DWARF II: use FTP, or MTP on Windows (**MTP Device** page).
+    No USB drive access on the DWARF II: use FTP, or MTP on Windows ([**MTP Device** page](#mtp)).
+
+## Copy a session from a DWARF II by MTP { #mtp }
+
+**App:** Scope Archive (V3.4.9+, Windows) → **MTP Device**, the Dwarf plugged in by USB in MTP mode
+
+1. Choose the session; those of the Dwarf's **RESTACKED** and **STARTRAILS** folders are listed too.
+2. Choose one of the Dwarf's backup drives, or **Another folder**.
+3. For a RESTACKED or STARTRAILS session, **Store in RESTACKED** (or STARTRAILS) puts it in the folder of that name on the drive, created if needed; unticked, it goes to the drive's root.
+4. Copy, and **stay on the page** until it ends.
+
+The free space is checked first, then each file once received. On a backup drive, the session is then registered in the archive: it appears in Explore.
 
 ## Free space on the Dwarf or the backup drive { #free-space }
 
