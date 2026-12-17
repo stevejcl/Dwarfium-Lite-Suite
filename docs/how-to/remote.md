@@ -69,6 +69,7 @@ Merges two Dwarfium Lite installations both ways:
 
 - **Dwarfs** missing on one side are copied (recognised by their ID, even under another config name);
 - **Programs** by their id — the most advanced state wins (Done / Error over Current over ToDo);
-- **Results, sites, preferences** missing on one side are copied; differences are only shown.
+- **Results, sites, preferences** missing on one side are copied; differences are only shown;
+- **[Spots](horizon.md)** (Hub 0.1.6, Lite 3.2.11) missing on one side are copied with their horizon, and with their site if needed. The same spot with another horizon on each side is only shown: delete the old one in Lite, then compare again.
 
 **Compare** lists every change (untick any), nothing is written before **Synchronize**. Lite must be stopped on both sides; a zip of both is made first in `sync_backups`. At startup the Hub tells you if an installation differs.

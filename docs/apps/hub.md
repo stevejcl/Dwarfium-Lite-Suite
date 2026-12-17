@@ -35,7 +35,7 @@ A map of your Dwarfium Lite installations — this PC, a source run, a laptop, a
 
 ## Synchronize tab
 
-Merges two Lite installations both ways (Dwarfs, programs, results, sites, preferences), after showing every change. Checked at startup.
+Merges two Lite installations both ways (Dwarfs, programs, results, sites and their spots, preferences), after showing every change. Checked at startup.
 → [Laptop in the field](../how-to/remote.md#laptop)
 
 ## Good to know
