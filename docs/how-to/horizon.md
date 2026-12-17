@@ -52,6 +52,10 @@ A complete capture saves its spot by itself, even if the page was closed meanwhi
 
 After a capture or a zip import, the panorama is shown with the horizon found, as a **blue line**: check that it follows the top of the trees and roofs.
 
+![The panorama from North to North, with the horizon found as a blue line over the trees and the roof](../assets/images/horizon-check.jpg)
+
+*A horizon captured with a DWARF mini: a tall tree in the South-East, a house in the West. The landscape is blurred for these docs; the app shows the photos.*
+
 To correct it, type one line per stretch — *from azimuth*, *to azimuth*, *altitude* — then **Preview corrections** and **Save**:
 
 ```text
