@@ -2,7 +2,7 @@
 
 The highlights of the latest versions, with the page that explains them. Every detail is in each app's changelog:
 [Dwarfium Lite](https://github.com/stevejcl/astro_dwarf_session/blob/NiceGui_V3_multi/CHANGELOG.md) ·
-[Scope Archive](https://github.com/stevejcl/dwarfium-scope-archive/blob/main/CHANGELOG.md) ·
+[Scope Archive](https://github.com/stevejcl/dwarfium-scope-archive/blob/evolution-main/CHANGELOG.md) ·
 [Hub](https://github.com/stevejcl/dwarfium-hub/blob/main/CHANGELOG.md)
 
 ## Dwarfium Lite
