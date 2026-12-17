@@ -24,6 +24,8 @@ The Site needs its location. Three ways to get the horizon:
 
 Type the **Spot name** first; left empty, an imported spot takes the file's name. Each spot is listed with its profile, from North to North. Importing a file under an existing name replaces that spot's horizon.
 
+![A Site with two spots, Garden and Entrance, and the profile of their horizon](../assets/images/spots-site.png){ width="414" }
+
 ??? info "The .hrz format"
     One `azimuth altitude` pair per line, in degrees (0 = North, 90 = East). The points can be sparse: the heights between them are interpolated. `#` and `;` start a comment.
 
@@ -80,6 +82,10 @@ The chart uses the spots of the Sites **within 2 km** of the Dwarf's location (i
 - **Spot** — *Automatic (best spot)*, one spot, or *No horizon*.
 - The spots are ranked by their longest continuous slot, with its times: click one to choose it.
 - **Use best slot** takes the slot of the chosen spot.
+
+![The altitude chart of the Pleiades with the horizon of the best spot, and the two spots ranked below](../assets/images/spot-altitude-chart.png){ width="482" }
+
+*The Pleiades on 17 December: 8 h from the entrance, 6 h 40 from the garden, where the trees hide them longer in the evening.*
 
 ## Where else the horizon is used { #used-by }
 

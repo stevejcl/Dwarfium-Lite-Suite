@@ -45,6 +45,8 @@ Then, on the *Plan a target* page:
 - **Use best slot** fills the start and end times; a click on the curve sets the start time.
 - In the native schedule editor, the targets already added are drawn in red, so the next one fits in the gaps.
 
+![The catalog list with its Visible column: the time, the best spot and the hours for each target](../assets/images/catalog-visible.png)
+
 !!! info "Shared catalog"
     Lite uses Scope Archive's catalog when it is installed next to it (or pointed to by `DWARFIUM_ARCHIVE_DIR`), otherwise its own copy (`assets/dso_catalog.json`). Your own objects are in `catalog_add_on.json`: next to Scope Archive's catalog (it reads them too), else in `~/.astro_dwarf_session/`.
 
