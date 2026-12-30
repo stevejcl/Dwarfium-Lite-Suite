@@ -8,6 +8,8 @@ tags:
 
 All of this is set per Dwarf in **Dwarfium Lite → Programs page → Scripts tab → *After the session and end of the night***. Lite must be running and connected: a delay in progress is lost if it restarts.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/E-jAowOVhdk" title="Leave your Dwarf alone at night (video, 3:15)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Get the Dwarf off its end-of-session screen { #leave-screen }
 
 After a capture the Dwarf stays on its end-of-session screen, **still tracking** (battery).

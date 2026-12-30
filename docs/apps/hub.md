@@ -9,6 +9,8 @@ tags:
 
 [Releases](https://github.com/stevejcl/dwarfium-hub/releases){ .md-button .md-button--primary } [Source](https://github.com/stevejcl/dwarfium-hub){ .md-button }
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YLfC9pE5HfE" title="Dwarfium Hub (video, 2:48)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Applications tab
 
 | Feature | What it does | How-to |

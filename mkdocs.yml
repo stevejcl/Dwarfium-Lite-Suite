@@ -106,6 +106,7 @@ nav:
       - Watch, share and work remotely: how-to/remote.md
       - Install, update, maintain: how-to/maintain.md
       - All topics (tags): tags.md
+  - Videos: videos.md
   - The apps:
       - apps/index.md
       - Dwarfium Hub: apps/hub.md

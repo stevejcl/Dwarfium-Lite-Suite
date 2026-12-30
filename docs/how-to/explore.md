@@ -7,6 +7,8 @@ tags:
 
 # Check and explore results
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/kFRKLs0TmOc" title="Explore and sort your images (video, 2:16)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## See what the Dwarf really saved { #view-check }
 
 **App:** Dwarfium Lite → Programs → **Results**, or the native schedule list

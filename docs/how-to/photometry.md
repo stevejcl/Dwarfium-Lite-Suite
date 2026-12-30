@@ -9,6 +9,10 @@ tags:
 
 A Dwarf with nothing else to do can follow a variable star: an eclipsing binary's minimum, a pulsating star's maximum. **Dwarfium Lite** plans and captures it, the **Dwarfium Archive Selector** Siril script measures it, and **Scope Archive** keeps the light curves next to the sessions.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/5dLlC9watTY" title="Measure a variable star (video, 3:25)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
+The exposure check shown in Dwarfium Lite needs version 3.2.12 or later.
+
 ## Find tonight's minima and maxima { #minima }
 
 **App:** Dwarfium Lite → a Dwarf's **Programs** page → variable stars button (top right) → program editor → **Variable star: min / max**

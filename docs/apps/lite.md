@@ -9,6 +9,8 @@ tags:
 
 [Releases](https://github.com/stevejcl/astro_dwarf_session/releases){ .md-button .md-button--primary } [Source](https://github.com/stevejcl/astro_dwarf_session){ .md-button }
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/FMlYAf1DQKI" title="Dwarfium Lite (video, 1:31)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Dashboard (home page)
 
 One card per Dwarf: connected or not, battery, sensor temperature, free space, the target being shot, capture progress (captured / requested, stacked, end time), a live thumbnail, the last program's result. **Connect all**; reorder or hide cards.

@@ -37,6 +37,14 @@ One sentence on what it does and when to use it.
     The thing people get wrong.
 ```
 
+## Add a video
+
+Put it once, in the page or section it illustrates, and add its line to `docs/videos.md`:
+
+```html
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="What it shows (video, 2:30)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+```
+
 ## Preview locally
 
 ```sh
