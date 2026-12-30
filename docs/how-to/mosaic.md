@@ -7,6 +7,8 @@ tags:
 
 # Mosaics and the Milky Way
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/V5mHUb81LvY" title="Mosaics and the Milky Way (video, 3:24)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Shoot a mosaic of a big target { #dwarf-mosaic }
 
 **App:** Dwarfium Lite
@@ -23,19 +25,19 @@ The catalog's **Mosaic Inspector** then shows the tiles' footprints and composit
 **App:** Dwarfium Lite → a Dwarf's **Programs** page, or `/mosaic-planner` (add `?lang=fr` to open it in a given language); works from a phone
 
 1. Pick a **Site** or use the browser's location. With a Site, choose a [**spot**](horizon.md) too: its horizon becomes the sky limit.
-2. The sky chart shows the twilight, the galactic plane and the Moon. With a spot, its horizon is the red line: green is usable sky, pale red is high enough but hidden. Tiles are scheduled only where the sky is free (the [foreground pass](#foreground) keeps its own low limit).
+2. The sky chart shows the twilight and the galactic plane. With a spot, its horizon is the red line: green is usable sky, pale red is high enough but hidden. Tiles are scheduled only where the sky is free (the [foreground pass](#foreground) keeps its own low limit).
 3. Center a grid of tiles sized to your Dwarf's **Wide** field (EQ or Alt-Az framing); set each tile's exposure and count.
-4. Check the **Moon** per tile (position, altitude, phase at that tile's time).
+4. Check the **Moon** with the 🌙 button of each tile: its phase, its distance from the tile and its altitude at that tile's time.
 5. **Send**: one program per tile, named `MW Tile R1C1`, `MW Tile R1C2`… in Lite's scheduler.
 
 ## Keep the trees / roof sharp in front of the Milky Way { #foreground }
 
-**Apps:** Dwarfium Lite (planner) + Scope Archive (assembly)
+**Apps:** Dwarfium Lite (planner) + an image editor
 
 The sky turns 15° an hour, the foreground doesn't: over a 2-hour mosaic each tile sees the trees elsewhere against the stars.
 
 - In the Milky Way planner, tick **Foreground pass** (at the start or at the end, 5 images per tile by default): the same tiles again, one right after the other, named `MW Tile R1C1 Decor`. The foreground is frozen at almost the same time on every tile.
-- Scope Archive's Milky Way tab puts that foreground back in front of the mosaic.
+- Scope Archive's Milky Way tab assembles the **sky only**. Untick the `Decor` tiles there, and add the foreground to the finished mosaic in an image editor.
 
 For a single wide session whose foreground came out smeared, see [Fix the foreground](process.md#fix-foreground).
 

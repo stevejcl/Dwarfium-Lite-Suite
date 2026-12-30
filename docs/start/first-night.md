@@ -9,6 +9,8 @@ tags:
 
 One complete cycle, with the simplest path at each step. Every step links to the how-to page with the other ways of doing it.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/qiK4XAlo30Y" title="Your first night (video, 2:33)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ```mermaid
 flowchart LR
     A[1. Choose<br/>a target] --> B[2. Plan it<br/>tonight] --> C[3. Shoot] --> D[4. Check<br/>the result] --> E[5. Archive]

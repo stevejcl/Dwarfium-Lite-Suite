@@ -70,6 +70,14 @@ Drive, plan, archive and process with your **DWARF II, DWARF 3 and DWARF mini** 
 
     [:octicons-arrow-right-24: I want to…](how-to/index.md)
 
+-   :material-play-circle:{ .lg .middle } **I'd rather watch**
+
+    ---
+
+    Seventeen short videos, from the first look at each app to the advanced features.
+
+    [:octicons-arrow-right-24: Videos](videos.md)
+
 -   :material-new-box:{ .lg .middle } **I already use them**
 
     ---

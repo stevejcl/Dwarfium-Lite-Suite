@@ -45,7 +45,7 @@
 
     | File / folder | Holds |
     |---|---|
-    | `dwarf_backup.db` (+ `.bak`, `.last`) | The archive database and its automatic copies |
+    | `dwarf_backup.db` (+ `.bak`, `.last`) | The archive database and its automatic copies, in the `db` folder → [Restore](../how-to/archive.md#db-restore) |
     | `db/dso_catalog.json` | DSO catalog (also used by Lite when installed side by side) |
     | `transfer_journal.json` | Transfer history |
     | `logs/` | Analyze-everything logs |

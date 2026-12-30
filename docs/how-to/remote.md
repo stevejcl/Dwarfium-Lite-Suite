@@ -7,6 +7,8 @@ tags:
 
 # Watch, share and work remotely
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/KhUb5GKfCLw" title="Your Dwarfs from anywhere (video, 2:54)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Use the apps from my phone { #phone }
 
 The apps are local web apps: any device on the same network opens them in a browser.

@@ -10,6 +10,8 @@ A target 25° high is no use behind a 30° tree. A **spot** is a place of a [Sit
 
 Without spots nothing changes: only the minimum altitude counts.
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Un48gTAv8wk" title="Spots and horizons (video, 3:05)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Create a spot { #create }
 
 **App:** Dwarfium Lite → **Sites** → *Spots and horizons*, on the Site's card

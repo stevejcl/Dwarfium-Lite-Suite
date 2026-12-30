@@ -6,11 +6,13 @@ tags:
 
 # Process images
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/3xmV93POsEU" title="From Scope Archive to Siril (video, 2:38)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Prepare a session for Siril { #siril }
 
 **App:** Scope Archive → Explore → **Prepare for Siril**
 
-Copies the session's lights — and the matching darks from the [Dark Library](#darks) when the 🎯 badge found some — to a processing folder, with a `siril_session.json`. The frames the Dwarf rejected (`failed_`) are left out. Run it in Siril with the **Dwarfium Archive Selector** script (by Stefan Schmidt-Bilkenroth; a copy is in Scope Archive's `extern` folder) to calibrate, register and stack — or to [measure a variable star](photometry.md#measure).
+Writes a `siril_session.json` that lists the session's lights, and the matching darks from the [Dark Library](#darks) when the 🎯 badge found some. No image is copied at this point. In Siril, the **Dwarfium Archive Selector** script (by Stefan Schmidt-Bilkenroth; a copy is in Scope Archive's `extern` folder) reads that file, copies the images to its working folder without the frames the Dwarf rejected (`failed_`), then calibrates, registers and stacks them. It can also [measure a variable star](photometry.md#measure).
 
 The script also:
 

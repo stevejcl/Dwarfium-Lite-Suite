@@ -6,7 +6,7 @@ tags:
 
 # Install everything with the Hub
 
-The **Dwarfium Hub** downloads the latest version of each app for your system, installs it and starts it. You never unzip anything by hand again: updates are one click, and your data is never touched by them.
+The **Dwarfium Hub** downloads the latest version of each app for your system, installs it and starts it. You never unzip anything by hand again: updates are one click, and your data is never touched by them. [A short video](../apps/hub.md) shows the Hub at work.
 
 ## 1. Get the Hub
 

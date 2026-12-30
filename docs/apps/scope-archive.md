@@ -9,6 +9,8 @@ tags:
 
 [Releases](https://github.com/stevejcl/dwarfium-scope-archive/releases){ .md-button .md-button--primary } [Source](https://github.com/stevejcl/dwarfium-scope-archive){ .md-button }
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/feqYG4NMZgI" title="Dwarfium Scope Archive (video, 1:25)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Pages
 
 | Page | What it does | How-to |

@@ -7,6 +7,8 @@ tags:
 
 # Back up and tidy sessions
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Id2WKXY_BsQ" title="Back up and tidy your sessions (video, 2:43)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Archive one session right after the night { #one-session }
 
 **Apps:** Dwarfium Lite → Scope Archive (V3.4.0+)
@@ -32,7 +34,7 @@ The buttons are greyed while Scope Archive isn't running. When it runs as an app
 The transfer goes on in the background: browse other pages meanwhile (a badge in the menu shows progress). Closing the app stops it. **Restore** copies the other way, backup → Dwarf.
 
 !!! note "DWARF II"
-    No USB drive access on the DWARF II: use FTP, or MTP on Windows ([**MTP Device** page](#mtp)).
+    No USB drive access on the DWARF II: use FTP, or MTP on Windows ([**MTP Device** page](#mtp)). Its microSD card in a card reader works too, like a USB drive; take it out gently, with the Dwarf off.
 
 ## Copy a session from a DWARF II by MTP { #mtp }
 
@@ -76,3 +78,17 @@ For one drive only: **Backup Drive** → **Analyze Current Drive**, **Check Sess
 **App:** Scope Archive → **Settings** → *Database Backup*
 
 Automatic copies: `.bak` at startup, `.last` at shutdown. **Backup now** saves a dated copy to any folder.
+
+### Restore the database { #db-restore }
+
+The database and its copies are in the `db` folder of Scope Archive: `dwarf_backup.db`, `dwarf_backup.db.bak` and `dwarf_backup.db.last`.
+
+!!! warning "Copy them elsewhere first"
+    Each start replaces `.bak` and each stop replaces `.last`, even when the database is damaged. Copy the whole `db` folder somewhere else **before you close or restart** Scope Archive.
+
+1. Copy the `db` folder to another place, then close Scope Archive.
+2. In your copy, choose the file to go back to: `.bak` (the last start), `.last` (the last stop), or a dated copy made with **Backup now**.
+3. Copy it into Scope Archive's `db` folder under the name `dwarf_backup.db`, in place of the damaged one.
+4. Start Scope Archive, then run [**Analyze everything**](#analyze-all) to find the sessions added since that copy.
+
+Your images are not in the database: restoring it doesn't touch them.

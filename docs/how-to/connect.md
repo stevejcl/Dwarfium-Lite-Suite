@@ -25,6 +25,10 @@ A Site = a Wi-Fi network + a location + a timezone. Create one per place you obs
 - every time shown and typed for that Dwarf is in its Site's timezone (handy for a remote site in another timezone);
 - each Site can hold several [spots with their horizon](horizon.md) (terrace, bottom of the garden…).
 
+The same Dwarf moved to a second site, then back home:
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/MxFZ7YMz1vQ" title="One Dwarf, two sites (video, 2:12)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 ## Wake up a Dwarf that no longer answers { #wake-up }
 
 **App:** Dwarfium Lite

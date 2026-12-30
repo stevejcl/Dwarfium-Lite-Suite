@@ -16,6 +16,10 @@ tags:
 - **Live view** — Tele and Wide panels, each foldable; a **Stacked / Last frame** switch; **Full screen** opens the [live stacking view](#full-screen).
 - The lights and power-indicator buttons work during a capture too. **Shut down** (far right of *Disconnect*) powers the Dwarf off after a confirmation.
 
+In the field, from a phone: **EQ Solving**, then the calibration.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/cuTmauJG_Yk" title="Set up in the field (video, 2:17)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 !!! note "Live view needs FFmpeg"
     The RTSP live view uses FFmpeg. Without it, the Dwarf's page and the log file say so.
 
@@ -45,6 +49,8 @@ The stacked image can hide a problem. This page shows the Dwarf's small JPG of *
 The image goes through Dwarfium Lite: the Dwarf is asked once per new image, whatever the number of viewers, and a phone over HTTPS or Tailscale sees it too.
 
 ## Create a program and run it later { #program }
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/YVdy6GrJ0qU" title="Programs and schedules (video, 3:09)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 **App:** Dwarfium Lite → a Dwarf's **Programs** page
 

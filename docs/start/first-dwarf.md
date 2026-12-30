@@ -22,6 +22,8 @@ You can also create a Site on the spot with the **+** next to any Site picker.
 
 ## 2. Add the Dwarf (Dwarfium Lite)
 
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/39Ya0YjCyew" title="Add your first Dwarf (video, 1:56)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+
 === "With Bluetooth (pairing)"
 
     1. On the dashboard, tap **+**.
@@ -41,6 +43,10 @@ You can also create a Site on the spot with the **+** next to any Site picker.
 The Dwarf now has its card on the dashboard: connection, battery, temperature, free space, current capture. **Connect all** connects every Dwarf in one click.
 
 ## 3. Declare it in Scope Archive (optional)
+
+This video starts from an empty Scope Archive: first Dwarf, first backup, first darks.
+
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/67ilIU1fYgA" title="Set up Scope Archive (video, 2:30)" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
 
 If you use Scope Archive, the Dwarf must exist there too — with its **USB path** (e.g. `I:\Astronomy`, DWARF 3 / mini) and/or its **IP** for FTP.
 
